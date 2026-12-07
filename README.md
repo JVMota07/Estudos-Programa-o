@@ -1,2 +1,1 @@
-# POO
-programação orientada a objetos 
+Hi,I'm Jean Mota! I'm young programmer!
